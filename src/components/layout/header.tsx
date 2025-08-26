@@ -12,6 +12,7 @@ export function Header() {
         </div>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
           <Link href="/#about" className="transition-colors hover:text-primary">About</Link>
+          <Link href="/#skills" className="transition-colors hover:text-primary">Skills</Link>
           <Link href="/#work" className="transition-colors hover:text-primary">Work</Link>
           <Link href="/#philosophy" className="transition-colors hover:text-primary">Philosophy</Link>
           <Link href="/#contact" className="transition-colors hover:text-primary">Contact</Link>
