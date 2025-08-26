@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Mail, Twitter, Send, User } from "lucide-react";
-import { PopupButton } from "react-calendly";
+import { InlineWidget } from "react-calendly";
 import { useEffect, useState } from "react";
 
 const contactLinks = [
@@ -27,29 +27,31 @@ export function Contact() {
             Let's Connect
           </h2>
           <p className="text-lg text-muted-foreground mt-2">
-            Find me on any of these platforms, or schedule a call.
+            Find me on any of these platforms, or schedule a call below.
           </p>
         </div>
-        <div className="max-w-sm mx-auto grid grid-cols-1 gap-4">
-          {contactLinks.map((link) => (
-            <Button key={link.name} variant="outline" size="lg" className="justify-start" asChild>
-              <a href={link.href} target="_blank" rel="noopener noreferrer">
-                <div className="flex items-center gap-4">
-                  {link.icon}
-                  <span>{link.name}</span>
-                  <span className="text-muted-foreground ml-auto">{link.user}</span>
-                </div>
-              </a>
-            </Button>
-          ))}
-          {mounted && (
-            <PopupButton
-              url="https://calendly.com/team-korbinai/30min"
-              rootElement={document.body}
-              text="Schedule a Call"
-              className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-11 px-8"
-            />
-          )}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+            <div className="max-w-sm mx-auto w-full grid grid-cols-1 gap-4">
+            {contactLinks.map((link) => (
+                <Button key={link.name} variant="outline" size="lg" className="justify-start" asChild>
+                <a href={link.href} target="_blank" rel="noopener noreferrer">
+                    <div className="flex items-center gap-4">
+                    {link.icon}
+                    <span>{link.name}</span>
+                    <span className="text-muted-foreground ml-auto">{link.user}</span>
+                    </div>
+                </a>
+                </Button>
+            ))}
+            </div>
+            <div className="min-h-[700px]">
+                {mounted && (
+                    <InlineWidget 
+                        url="https://calendly.com/team-korbinai/30min"
+                        styles={{height: '700px'}}
+                    />
+                )}
+            </div>
         </div>
       </div>
     </section>
