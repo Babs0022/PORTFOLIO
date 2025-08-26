@@ -23,7 +23,7 @@ export function Hero() {
         </div>
         <div className="flex justify-center">
           <Image
-            src="/images/babs.jpg"
+            src="/public/babs.jpg"
             alt="Elijah 'Babs' Babatunde"
             width={400}
             height={400}
