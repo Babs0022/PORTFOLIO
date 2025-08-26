@@ -13,9 +13,12 @@ export function Hero() {
           </h1>
           <AnimatedTagline />
           <p className="text-lg text-muted-foreground">
-            Founder of KorbinAI, a platform redefining how humans and AI converse.
+            KorbinAI is a platform powering an AI assistant and partner for non-technical creatives.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <Button size="lg" asChild>
+              <Link href="https://korbinai.com" target="_blank">The Future of AI</Link>
+            </Button>
             <Button size="lg" variant="outline" asChild>
               <Link href="/#contact">Connect With Me</Link>
             </Button>
