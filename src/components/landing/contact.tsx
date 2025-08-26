@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { Mail, Twitter, Send, User, Calendar } from "lucide-react";
+import { Mail, Twitter, Send, User } from "lucide-react";
 import { PopupButton } from "react-calendly";
 import { useEffect, useState } from "react";
 
@@ -13,12 +13,10 @@ const contactLinks = [
 ];
 
 export function Contact() {
-  const [rootElement, setRootElement] = useState<HTMLElement | null>(null);
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    if (typeof document !== "undefined") {
-      setRootElement(document.getElementById("__next"));
-    }
+    setMounted(true);
   }, []);
 
   return (
@@ -44,10 +42,10 @@ export function Contact() {
               </a>
             </Button>
           ))}
-          {rootElement && (
+          {mounted && (
             <PopupButton
               url="https://calendly.com/team-korbinai/30min"
-              rootElement={rootElement}
+              rootElement={document.body}
               text="Schedule a Call"
               className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-11 px-8"
             />
