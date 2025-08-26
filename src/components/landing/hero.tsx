@@ -23,13 +23,12 @@ export function Hero() {
         </div>
         <div className="flex justify-center">
           <Image
-            src="https://picsum.photos/400/400"
+            src="/images/babs.jpg"
             alt="Elijah 'Babs' Babatunde"
             width={400}
             height={400}
             className="rounded-[3rem] shadow-2xl"
             priority
-            data-ai-hint="portrait person"
           />
         </div>
       </div>
