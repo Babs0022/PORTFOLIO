@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Space Grotesk', 'sans-serif'],
+        body: ['Instrument Sans', 'sans-serif'],
+        headline: ['Instrument Sans', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
