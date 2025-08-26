@@ -28,7 +28,7 @@ export function Work() {
                             <div>
                                 <CardTitle className="font-headline text-2xl md:text-3xl">KorbinAI</CardTitle>
                                 <CardDescription>
-                                    <a href="https://github.com/babs/korbinai-example" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline text-primary">
+                                    <a href="https://korbinai.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline text-primary">
                                         korbinai.com <ExternalLink className="w-4 h-4" />
                                     </a>
                                 </CardDescription>
