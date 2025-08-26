@@ -44,13 +44,16 @@ export function Contact() {
                 </Button>
             ))}
             </div>
-            <div className="min-h-[700px]">
-                {mounted && (
-                    <InlineWidget 
-                        url="https://calendly.com/team-korbinai/30min"
-                        styles={{height: '700px'}}
-                    />
-                )}
+            <div>
+                <h3 className="font-headline text-2xl font-bold tracking-tight text-center md:text-left mb-4">Schedule a call</h3>
+                <div className="min-h-[700px]">
+                    {mounted && (
+                        <InlineWidget 
+                            url="https://calendly.com/team-korbinai/30min"
+                            styles={{height: '700px'}}
+                        />
+                    )}
+                </div>
             </div>
         </div>
       </div>
