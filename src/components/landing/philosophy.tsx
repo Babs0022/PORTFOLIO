@@ -33,7 +33,7 @@ export function Philosophy() {
                 </CardHeader>
                 <CardContent>
                     <blockquote className="border-l-2 border-primary pl-4 italic text-lg text-foreground">
-                    "I believe AI should be more than just a tool. It should be conversational, contextual, and feel alive. Technology should adapt to us, not the other way around."
+                    "I believe AI should be more than just a tool. It should be more of a collaborative partner, conversational, contextual, and feel alive. Technology should adapt to us, not the other way around."
                     </blockquote>
                 </CardContent>
             </Card>
