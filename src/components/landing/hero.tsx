@@ -16,9 +16,6 @@ export function Hero() {
             Founder of KorbinAI, a platform redefining how humans and AI converse.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-            <Button size="lg" asChild>
-              <a href="https://github.com/babs/korbinai-example" target="_blank" rel="noopener noreferrer">Explore KorbinAI</a>
-            </Button>
             <Button size="lg" variant="outline" asChild>
               <Link href="/#contact">Connect With Me</Link>
             </Button>
