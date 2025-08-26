@@ -37,7 +37,7 @@ export function Work() {
                     </CardHeader>
                     <CardContent className="p-0">
                         <p className="text-lg text-muted-foreground mb-4">
-                            Redefining how humans and AI converse through a context-aware, personable, and truly interactive platform.
+                            KorbinAI is an AI partner built to eliminate the barrier of creation for non technical people. In the present world, the number of non-technical individual with the aim of putting something out there has insanely increased and still increasing. In order for these individuals to put something out there, I built KorbinAI with the aim "you dont need to be technical to ship cool stuffs". With KorbinAI, you can brainstorm and create easily and faster. It's built to understand your need before you even ask. Another problem most people face is wrting prompt, i mean actionable ones that can actually move AI to do the job well and there's this saying that "The output you get from AI is directly tied to the kind of input you feed it", KorbinAI is solving that problem as you don't have to be an AI power user before you can use it. All of these when put together moves KorbinAI from just another  AI chat bot to that amazing partner you will ever need.
                         </p>
                         <div className="flex flex-wrap gap-2">
                             <Badge variant="secondary">Next.js</Badge>
