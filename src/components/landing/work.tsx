@@ -49,7 +49,7 @@ export function Work() {
                 </div>
                 <div className="relative min-h-[300px] md:min-h-0">
                     <Image 
-                        src="/public/ogimage.png"
+                        src="/images/ogimage.png"
                         alt="KorbinAI application screenshot"
                         fill
                         className="object-cover"
