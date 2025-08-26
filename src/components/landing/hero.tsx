@@ -27,7 +27,7 @@ export function Hero() {
             alt="Elijah 'Babs' Babatunde"
             width={400}
             height={400}
-            className="rounded-[3rem] shadow-2xl"
+            className="rounded-full shadow-2xl"
             priority
           />
         </div>
